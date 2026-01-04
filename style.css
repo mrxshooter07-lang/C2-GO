@@ -1,0 +1,121 @@
+@import url('https://fonts.googleapis.com/css2?family=Quantico:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Quantico", sans-serif;
+}
+.container{
+    max-width: 1220px;
+    margin: 0 auto;
+}
+header{
+    background-color: #272C3D;
+    height: 60px;
+}
+body{
+    background-color: #000000;
+}
+.bem{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    color: white;
+
+}
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 50px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+}
+section{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+h1{
+    text-align: center;
+    margin-top: 50px;
+    color: white;
+}
+.ba{
+    justify-content: center;
+    padding: 0px 150px;
+}
+nav ul li:hover{
+    color: chocolate;
+}
+.sa{
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 30px;
+    padding: 50px;
+    margin: 50px;
+}
+.bola p{
+    flex-wrap: wrap;
+font-weight: 400px;
+font-size: 14px;
+line-height: 100%;
+letter-spacing: 0%;
+padding: 50px;
+margin: 50px;
+}
+h2{
+    color: white;
+    padding: 50px;
+    margin: 50px;
+}
+.sa p{
+     flex-wrap: wrap;
+    font-weight: 400px;
+     font-size: 14px;
+     line-height: 100%;
+     padding: 50px;
+     margin: 50px;
+    font-style: 20px;
+    color: rgb(255, 255, 255);
+    margin: 26px 0;
+    line-height: 32px;
+}
+.bemm{
+        display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    color: white;
+}
+footer{
+        display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+   background-color: #272C3D;
+   height:80px;
+}
+option{
+    width: 165.49000549316406px;
+height: 30px;
+top: 20px;
+left: 1070.59px;
+border-radius: 5px;
+
+
+}
+input{
+    width: 200px;
+height: 30px;
+top: 20px;
+left: 790.53px;
+border-radius: 5px;
+}
+
+
